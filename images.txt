@@ -1,4 +1,4 @@
-openjdk:17
+#openjdk:17
 #支持私库
 #node:22.22.0
 #mcr.microsoft.com/dotnet/framework/sdk:4.8.1
